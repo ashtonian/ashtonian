@@ -1,4 +1,4 @@
-I design and build distributed systems in Go, from device messaging and brokers to the Kubernetes fleets they run on. Austin, Texas · [ashtonkinslow.com](https://www.ashtonkinslow.com)
+I design and build distributed systems in Go, from message brokers and pipelines to the Kubernetes fleets they run on. Austin, Texas · [ashtonkinslow.com](https://www.ashtonkinslow.com)
 
 ## Go libraries
 
