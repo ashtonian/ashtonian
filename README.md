@@ -3,12 +3,12 @@ I design and build distributed systems in Go, from message brokers and pipelines
 ## Go libraries
 
 - [mqttv5](https://github.com/ashtonian/mqttv5): MQTT v5 client with reconnects, session resumption and in-flight replay built in. Fails over across brokers, fans out to independent ones, and keeps publishing through outages and restarts. Standard library only at its core.
-- [pkg/quarry](https://github.com/ashtonian/pkg/tree/main/quarry): Resource APIs from Go struct tags: filters, sorts, keyset pages, search, facets and patches, served as one HTTP contract. Runs on PostgreSQL, SQLite, CockroachDB or in memory, with Go and TypeScript clients.
+- [quarry](https://github.com/ashtonian/quarry): Resource APIs from Go struct tags: filters, sorts, keyset pages, search, facets and patches, served as one HTTP contract. Runs on PostgreSQL, SQLite or CockroachDB, with Go and TypeScript clients.
 - [pkg/config](https://github.com/ashtonian/pkg/tree/main/config): Typed configuration from defaults, files, environment and flags. Validated, hot-reloadable and redacted when printed. Built on koanf, with a Kong provider for CLI flags.
 - [pkg/httpx](https://github.com/ashtonian/pkg/tree/main/httpx): Retries, circuit breakers, ETag caching, compression and rate limits for a plain `http.Client`, as composable `RoundTripper` layers.
 - [pkg/gowalker](https://github.com/ashtonian/pkg/tree/main/gowalker): Struct-tag plumbing for libraries configured by tags: field naming conventions, per-type metadata, field readers and writers.
 
-Each is an independently versioned module in [pkg](https://github.com/ashtonian/pkg), alongside `state`, `process`, `onepassword` and `jsonvalue`.
+The `pkg/` libraries are independently versioned modules in [pkg](https://github.com/ashtonian/pkg), alongside `state`, `process` and `onepassword`.
 
 ## Tools and infrastructure
 
